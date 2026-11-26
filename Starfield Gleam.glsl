@@ -107,14 +107,6 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
         // fade
         smoothstep(1.,.9,depth)*depth;
     }
-    // Output to screen
-    //vec2 mappedUV = uv*vec2(0.5,1.)+0.5;
-    //vec4 inColor = texture(iChannel0,mappedUV);
-    //vec4 Highlight = clamp(Bloom(mappedUV,iChannel0, BlurSize())-Threshold(),0.0,1.0)*1.0/(1.0-Threshold());
-    
-    //col = col + inColor.xyz;
-    //col  = (col+ Blend(inColor, Highlight).xyz);
-    //(col+ Blend(inColor, Highlight).xyz)/2.;
     
     fragColor = vec4(col,1.0);
 }

@@ -1,7 +1,4 @@
-//
-/* Panteleymonov Aleksandr Konstantinovich 2015
-//
-// if i write this string my code will be 0 chars, :) */
+// Panteleymonov Aleksandr Konstantinovich 2015
 
 #define iterations 15.0
 #define depth 0.0125
@@ -60,14 +57,10 @@ float map(mediump vec2 rad)
 {
     float a;
     if (res<0.0015) {
-    	//a = noise2(rad.xy*20.6)*0.9+noise2(rad.xy*100.6)*0.1;
+    	// a = noise2(rad.xy*20.6)*0.9+noise2(rad.xy*100.6)*0.1;
         a = noise222(rad.xy,vec2(20.6,100.6),vec2(0.9,0.1));
-    } else if (res<0.005) {
-        //float a1 = mix(noise2(rad.xy*10.6),1.0,l);
-        //a = texture(iChannel0,rad*0.3).x;
-        a = noise2(rad.xy*20.6);
-        //if (a1<a) a=a1;
-    } else a = noise2(rad.xy*10.3);
+    }
+    else a = noise2(rad.xy*10.3);
     return (a-0.5);
 }
 
